@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="75 160 750 940" role="img" aria-label="Chelsea boot suede tan Tangkuban dengan panel elastis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#EADCC5"/>
+      <stop offset="1" stop-color="#EADCC5" stop-opacity=".82"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="52%">
+      <stop offset="0" stop-color="#DDCAB0"/>
+      <stop offset="1" stop-color="#DDCAB0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#B48355"/>
+      <stop offset=".58" stop-color="#B48355"/>
+      <stop offset="1" stop-color="#7E5531"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#453729" stop-opacity=".38"/>
+      <stop offset=".62" stop-color="#453729" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#453729" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".055"/></feComponentTransfer>
+    </filter>
+    <filter id="shoeShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#453729" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="450" cy="470" r="330" fill="url(#halo)"/>
+  <g fill="none" stroke="#453729" opacity=".2">
+    <circle cx="450" cy="500" r="300" stroke-dasharray="1 10"/>
+    <path d="M70 930 H830" stroke-width="1"/>
+    <path d="M70 150 H830" stroke-width="1" opacity=".5"/>
+  </g>
+  <g stroke="#453729" stroke-width="1.4" opacity=".36">
+    <path d="M70 70 h22 M81 59 v22"/><path d="M830 70 h-22 M819 59 v22"/>
+    <path d="M70 1030 h22 M81 1019 v22"/><path d="M830 1030 h-22 M819 1019 v22"/>
+  </g>
+  <g opacity=".5" fill="#453729" font-family="Georgia, serif" font-size="13" letter-spacing="3">
+    <text x="70" y="110">TAPAK</text>
+    <text x="830" y="110" text-anchor="end">CIBADUYUT</text>
+    <text x="70" y="1000">STUDIO / TANGKUBAN BOOT</text>
+    <text x="830" y="1000" text-anchor="end">BDG — ID</text>
+  </g>
+  <ellipse cx="466" cy="900" rx="360" ry="62" fill="url(#shadow)" filter="url(#soft)"/>
+  <g filter="url(#shoeShadow)">
+    
+    <g class="shoe">
+      <path d="M140,795 C136,745 148,700 172,670 C192,645 202,610 204,570
+               L200,470 C198,438 216,416 244,414 C270,412 288,430 292,458
+               L300,570 C306,600 326,622 354,640 C390,664 444,680 500,690
+               C564,702 624,718 674,748 C724,778 760,794 774,798 L140,798 Z"
+            fill="url(#leather)" stroke="#7E5531" stroke-width="3"/>
+      <path d="M172,670 C192,645 202,610 204,570 L200,470 C198,438 216,416 244,414
+               C270,412 288,430 292,458 L300,570 C296,540 286,520 270,514
+               C246,504 226,518 220,548 L210,670 Z" fill="#7E5531" opacity=".28"/>
+      <path d="M204,570 C210,596 226,614 244,626 C252,598 252,566 248,540
+               C244,514 226,500 208,508 Z" fill="#241d18" opacity=".55"/>
+      <path d="M208,508 C224,512 240,528 248,548" fill="none" stroke="#7E5531"
+            stroke-width="8" stroke-linecap="round" opacity=".5"/>
+      
+        <path d="M226,566 C238,516 242,474 240,446 L286,438 C292,478 294,522 300,566
+                 C286,588 250,592 226,566 Z" fill="#392718" opacity=".85"/>
+        <g stroke="#7E5531" stroke-width="2.4" opacity=".55">
+          <path d="M246,460 L254,570"/><path d="M262,452 L270,576"/>
+          <path d="M278,446 L286,570"/>
+        </g>
+        <path d="M226,566 C238,516 242,474 240,446" fill="none" stroke="#7E5531"
+              stroke-width="4" opacity=".5"/>
+        <path d="M300,566 C292,516 292,474 286,438" fill="none" stroke="#7E5531"
+              stroke-width="4" opacity=".5"/>
+        <path d="M216,414 C230,400 248,396 262,404 L258,394 C244,384 224,390 212,402 Z"
+              fill="#7E5531" opacity=".85"/>
+        
+      
+        <path d="M600,700 C618,728 632,762 640,798" fill="none" stroke="#7E5531"
+              stroke-width="2.2" stroke-dasharray="4 7" opacity=".55"/>
+        
+      
+        <path d="M540,692 C566,686 594,692 616,706" fill="none" stroke="#3E5138"
+              stroke-width="3" opacity=".45"/>
+        
+      <path d="M140,795 C122,814 128,842 152,852 L750,856 C776,854 788,838 782,816 L778,796 Z" fill="#5C3E28"/>
+      <path d="M140,795 L780,798 L780,812 C700,822 300,824 140,812 Z" fill="#392718" opacity=".4"/>
+      
+        <path d="M150,844 L300,846 L296,872 L154,868 Z" fill="#392718"/>
+        <path d="M150,844 L300,846" fill="none" stroke="#7E5531" stroke-width="2" opacity=".4"/>
+        
+      <path d="M190,690 C200,724 206,762 208,798" fill="none" stroke="#7E5531"
+            stroke-width="2.2" stroke-dasharray="4 7" opacity=".5"/>
+      <path d="M172,670 C192,645 202,610 204,570" fill="none" stroke="#ffffff"
+            stroke-width="2" opacity=".2"/>
+    </g>
+    
+  </g>
+  <rect width="900" height="1100" filter="url(#grain)" opacity=".9"/>
+</svg>
