@@ -1,0 +1,5 @@
+# TAPAK Cibaduyut is a plain static site (HTML, CSS and vanilla JS) with no
+# build step and no package manager. The site lives in the TAPAK-Cibaduyut/
+# folder, so Netlify publishes that folder as-is.
+[build]
+  publish = "TAPAK-Cibaduyut"
